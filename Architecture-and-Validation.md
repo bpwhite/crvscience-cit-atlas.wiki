@@ -28,6 +28,8 @@
 ## Preprints & Documentation
 - Preprint PDF: `Preprints/cit-atlas-bibliometric-graph-engine.pdf`
 - Preprint PDF: `Preprints/crv-science-public-apps-network.pdf`
+- Doc: `docs/SCIENTIFIC_METHODS.md`
+- Doc: `docs/USER_GUIDE.md`
 
 ## Standard Build & Test
 ```bash
