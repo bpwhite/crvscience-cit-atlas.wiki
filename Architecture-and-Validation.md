@@ -14,6 +14,7 @@
 - `src/graph_viewer.rs`
 - `src/gui.rs`
 - `src/integrity_bridges.rs`
+- `src/knowledge_backbone.rs`
 - `src/lib.rs`
 - `src/main.rs`
 - `src/models.rs`
