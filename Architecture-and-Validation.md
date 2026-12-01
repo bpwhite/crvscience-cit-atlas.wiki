@@ -11,6 +11,7 @@
 - `src/crawler.rs`
 - `src/downloader.rs`
 - `src/export.rs`
+- `src/field_audit.rs`
 - `src/graph_viewer.rs`
 - `src/gui.rs`
 - `src/integrity_bridges.rs`
