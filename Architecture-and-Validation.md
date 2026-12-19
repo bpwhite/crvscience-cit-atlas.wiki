@@ -6,6 +6,8 @@
 ## Source Modules (`src/`)
 - `src/analytics.rs`
 - `src/bio_entity_bridges.rs`
+- `src/citation_dynamics.rs`
+- `src/collaboration_audit.rs`
 - `src/community_detection.rs`
 - `src/corpus.rs`
 - `src/crawler.rs`
@@ -15,6 +17,7 @@
 - `src/graph_viewer.rs`
 - `src/gui.rs`
 - `src/integrity_bridges.rs`
+- `src/interdisciplinarity.rs`
 - `src/knowledge_backbone.rs`
 - `src/lib.rs`
 - `src/main.rs`
