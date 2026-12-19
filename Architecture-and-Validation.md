@@ -23,6 +23,7 @@
 - `src/main.rs`
 - `src/models.rs`
 - `src/rate_limiter.rs`
+- `src/research_fronts.rs`
 - `src/search_providers.rs`
 - `src/storage.rs`
 - `src/wgpu_graph.rs`
